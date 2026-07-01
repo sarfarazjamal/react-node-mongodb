@@ -1,0 +1,11 @@
+{
+  "name": "nodejs-snippets",
+  "private": true,
+  "description": "Node.js snippets workspace",
+  "scripts": {
+    "start": "npm start --prefix login",
+    "dev": "npm run dev --prefix login",
+    "build": "npm run build --prefix login",
+    "test": "npm test --prefix login"
+  }
+}
